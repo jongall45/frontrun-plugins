@@ -1,0 +1,10 @@
+{
+  "name": "frontrun",
+  "description": "Deal flow before the round. Tracks what 1,000+ venture investors follow on X and flags startups months before they raise — trending, convergence signals, semantic thesis search, founder intelligence. Includes the Frontrun MCP server (33 tools) and a deal-flow skill.",
+  "version": "1.0.0",
+  "author": { "name": "Frontrun", "email": "support@frontrun.vc", "url": "https://www.frontrun.vc" },
+  "homepage": "https://www.frontrun.vc/docs",
+  "repository": "https://github.com/jongall45/frontrun-mcp-server",
+  "license": "MIT",
+  "keywords": ["deal flow", "deal sourcing", "venture capital", "vc", "startups", "early-stage investing", "find startups early", "x api", "investor signal", "mcp", "startup discovery", "thesis search"]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "frontrun": {
+      "command": "npx",
+      "args": ["-y", "frontrun-mcp-server"]
+    }
+  }
+}

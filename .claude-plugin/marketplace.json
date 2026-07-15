@@ -1,0 +1,27 @@
+{
+  "name": "frontrun",
+  "owner": {
+    "name": "Frontrun",
+    "email": "support@frontrun.vc",
+    "url": "https://www.frontrun.vc"
+  },
+  "metadata": {
+    "description": "Deal flow before the round — pre-round VC deal-sourcing signal from 1,000+ investor follow graphs on X, for AI agents.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "frontrun",
+      "source": "./plugins/frontrun",
+      "description": "AI deal flow agent tool for X — find startups early via trending, investor convergence signals, semantic thesis search, and founder intelligence. 33 MCP tools + a deal-flow skill.",
+      "version": "1.0.0",
+      "author": { "name": "Frontrun", "url": "https://www.frontrun.vc" },
+      "homepage": "https://www.frontrun.vc/docs",
+      "repository": "https://github.com/jongall45/frontrun-mcp-server",
+      "license": "MIT",
+      "keywords": ["deal flow", "deal sourcing", "venture capital", "vc", "startups", "early-stage investing", "x api", "investor signal", "mcp", "startup discovery"],
+      "category": "productivity",
+      "strict": false
+    }
+  ]
+}
